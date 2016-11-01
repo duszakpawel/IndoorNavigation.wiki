@@ -55,5 +55,9 @@ Poszczególne komponenty odpowiadają kolejnym elementom tablic zdefiniowanym na
 
 mode: oneway, twoway, disabled; <br/>
 end: piętro na którym kończą się schody/winda<br/><br/>
+Poszczególne komponenty grupowane są w kolekcje. W języku istnieją również znaczniki:<br/>
+description - okalający cały opis<br/>
+maps - właściwa definicja mapy<br/>
+map - definicja piętra<br/>
 # Przykładowy plik:
 [http://pastebin.com/VM5JdeSB](http://pastebin.com/VM5JdeSB)
