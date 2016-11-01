@@ -60,4 +60,4 @@ description - okalający cały opis<br/>
 maps - właściwa definicja mapy<br/>
 map - definicja piętra<br/>
 # Przykładowy plik:
-[http://pastebin.com/VM5JdeSB](http://pastebin.com/VM5JdeSB)
+[http://pastebin.com/APwNYRbf](http://pastebin.com/APwNYRbf)
