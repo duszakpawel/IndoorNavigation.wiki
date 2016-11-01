@@ -8,6 +8,9 @@
 **S** - schody (2 m)<br/><br/>
 Poszczególne komponenty odpowiadają kolejnym elementom tablic zdefiniowanym na początku pliku.<br/><br/>
 <RoomsCollection>
+
+
+
      <Rooms floor="3">
         	<Room>312</Room>	// numer pokoju
         	<Room>313</Room>
@@ -18,6 +21,9 @@ Poszczególne komponenty odpowiadają kolejnym elementom tablic zdefiniowanym na
      </Rooms>
 </RoomsCollection>
 <BeaconsCollection>
+
+
+
      <Beacons floor="2">
 	       <Beacon>1</Beacon>		// id beacona
 	       <Beacon>2</Beacon>	
@@ -25,6 +31,9 @@ Poszczególne komponenty odpowiadają kolejnym elementom tablic zdefiniowanym na
      </Beacons>
 </BeaconsCollection>
 <ElevatorsCollection>
+
+
+
      <Elavators floor="0">
                <Elevator id="0">
                     <End>0</End>
@@ -34,6 +43,9 @@ Poszczególne komponenty odpowiadają kolejnym elementom tablic zdefiniowanym na
      </Elevators>
 </ElevatorsCollection>
 <StairsCollection>
+
+
+
      <Stairs floor="0">
 	      <Stair id="0" mode="twoway" end="2"></Stair> 
 	      <Stair id="1" mode="oneway" end="3"</Stair>
