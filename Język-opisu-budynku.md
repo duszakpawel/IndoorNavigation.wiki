@@ -1,11 +1,12 @@
 # Specyfikacja:
 
 **B** - beacon (a dokładniej ściana (0.5 m) na której znajduje się beacon bo tylko taki przypadek jest możliwy)<br/><br/>
-**D** - drzwi (punkt docelowy; jeśli w budynku znajdują się drzwi przez które trzeba przejść by gdzieś dojść to na mapie nie są one zaznaczone) (1 m)<br/><br/>
+**D** - drzwi (punkt docelowy; jeśli w budynku znajdują się drzwi przez które trzeba przejść by gdzieś dojść to na mapie nie są one zaznaczone) (0.5 m)<br/><br/>
 **-** - ściana (0.5 m); bloki poziome oznaczające muszą być oddzielane spacją dla efektu wizualnego<br/><br/>
 **~** - narożnik ściany (0 m)<br/><br/>
-**E** - winda (1 m)<br/><br/>
-**S** - schody (2 m)<br/><br/>
+**E** - winda (0.5 m)<br/><br/>
+**S** - schody (0.5 m)<br/><br/>
+Wszystko ma szerokość 0.5 m żeby ładnie się to wszystko "zgrywało". Jeśli drzwi zajmują w rzeczywistości 1.5 m należy je wówczas oznaczyć na mapie w postaci - D - (nie ma to żadnego znaczenia).<br/>
 Poszczególne komponenty odpowiadają kolejnym elementom tablic zdefiniowanym na początku pliku.<br/><br/>
 <RoomsCollection>
 
